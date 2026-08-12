@@ -30,7 +30,7 @@ Hello, I'm Ali Hinnawe, an aspiring full-stack web developer. I'm passionate abo
 
 - **Deep Learning & Machine Learning**
 
-- [![My Skills](https://skillicons.dev/icons?i=sklearn,pytorch,r&theme=light)](https://skillicons.dev)
+- [![My Skills](https://skillicons.dev/icons?i=sklearn,pytorch&theme=light)](https://skillicons.dev)
   
 - **Database:**
   
