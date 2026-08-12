@@ -48,11 +48,8 @@ Hello, I'm Ali Hinnawe, an aspiring full-stack web developer. I'm passionate abo
 
 - **Other**
 
-  [![My Skills](https://skillicons.dev/icons?i=latex,linux,ubuntu,linkedin,codepen,notion&theme=light)](https://skillicons.dev)
+  [![My Skills](https://skillicons.dev/icons?i=regex,latex,linux,ubuntu,linkedin,codepen,notion&theme=light)](https://skillicons.dev)
 
-  - Test-Driven Development (TDD) <i class="fas fa-vial"></i>
-  -  Asynchronous JavaScript and XML (AJAX) <i class="fas fa-vial"></i>
-  
 ## Selected Projects
 
 ### Project 1: [portfolio-react](https://github.com/alihinnawe/portfolio-react)
