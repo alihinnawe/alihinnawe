@@ -34,7 +34,7 @@ Hello, I'm Ali Hinnawe, an aspiring full-stack web developer. I'm passionate abo
   
 - **Database:**
   
-  [![My Skills](https://skillicons.dev/icons?i=mongodb,mysql,mariadb,postgres&theme=light)](https://skillicons.dev)
+  [![My Skills](https://skillicons.dev/icons?i=mongodb,mysql,postgres,mariadb&theme=light)](https://skillicons.dev)
     
 
 - **Version Control:**
