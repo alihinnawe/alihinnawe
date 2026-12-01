@@ -48,7 +48,7 @@ Hello, I'm Ali Hinnawe, an aspiring full-stack web developer. I'm passionate abo
 
 - **Other**
 
-  [![My Skills](https://skillicons.dev/icons?i=regex,latex,linux,ubuntu,linkedin,codepen,notion&theme=light)](https://skillicons.dev)
+  [![My Skills](https://skillicons.dev/icons?i=regex,latex,linux,ubuntu,apple,linkedin,codepen,notion&theme=light)](https://skillicons.dev)
 
 ## Selected Projects
 
