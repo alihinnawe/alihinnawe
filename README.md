@@ -1,154 +1,141 @@
 # I code because I enjoy creating things that make life simpler, quicker, and more enjoyable. And just like pizza, I think good code should be shared with everyone.
+
 ## Introduction
 
-Welcome to my portfolio! I'm Ali Hinnawe, a **Junior Data Analyst** with an M.Sc. in Data Science from the University of Potsdam and recently completed Data Analytics training at neuefische.
+Welcome to my portfolio! I'm Ali Hinnawe, a **Junior Data Analyst** with an M.Sc. in Cognitive Systems from the University of Potsdam and a background in Data Analytics training at neuefische.
 
-My background combines data analysis, statistical methods, and technical problem-solving. I work with SQL, Python, PostgreSQL, and dbt to prepare, validate, analyse, and transform data into meaningful insights.
+My background combines data analysis, statistical methods, computer science, and technical problem-solving. I work with **Python, SQL, PostgreSQL, and dbt** to prepare, validate, analyse, and transform data into meaningful insights.
 
-My projects include a cross-country economic analysis using World Bank and Eurostat data to investigate commodity-price movements and consumer-price inflation across five European countries. I am also developing an H&M Customer Intelligence project focused on customer behaviour, purchasing patterns, segmentation, and product preferences.
+My projects include a cross-country economic analysis using World Bank and Eurostat data to investigate commodity-price movements and consumer-price inflation across five European countries. I am also developing an **H&M Customer Intelligence** project focused on customer behaviour, purchasing patterns, customer segmentation, retention, and product preferences.
 
-Beyond traditional analytics, I am exploring local AI-powered analytical agents using LLMs, Python, and the Model Context Protocol (MCP) to automate analytical workflows and make data insights more accessible.
+Beyond traditional analytics, I am exploring locally hosted AI-powered analytical agents using LLMs, Python, and the Model Context Protocol (MCP) to support and automate analytical workflows.
 
 I am interested in applying data analytics, statistical thinking, and AI technologies to solve practical business problems and support data-driven decision-making.
 
-
 ## Table of Contents
+
 - [Skills](#skills)
-- [Projects](#projects)
+- [Selected Projects](#selected-projects)
 - [Education](#education)
+- [Certificates and Training](#certificates-and-training)
 - [Work Experience](#work-experience)
 - [Contact](#contact)
 
 ## Skills
 
-- **Front-End Development:**
+### Data Analytics and Programming
 
-  [![My Skills](https://skillicons.dev/icons?i=react,nextjs,html,css,js,ts&theme=light)](https://skillicons.dev)
+- **Languages:** Python, SQL
+- **Data Analysis:** Pandas, NumPy, Exploratory Data Analysis (EDA), Data Cleaning, Data Quality Analysis
+- **Statistics:** Hypothesis Testing, Correlation Analysis, Regression Analysis, Statistical Analysis
+- **Machine Learning:** Scikit-learn, Machine Learning Fundamentals
 
-- **Back-End Development:**
-  
-  [![My Skills](https://skillicons.dev/icons?i=nodejs&theme=light)](https://skillicons.dev)
-  [![My Skills](https://skillicons.dev/icons?i=php,java,py&theme=light)](https://skillicons.dev)
+### Databases and Data Engineering
 
-- **Deep Learning & Machine Learning**
+- PostgreSQL, MySQL, MongoDB
+- dbt Core
+- Data Modelling and Transformation
+- SQL Queries and Data Validation
 
-- [![My Skills](https://skillicons.dev/icons?i=sklearn,pytorch&theme=light)](https://skillicons.dev)
-  
-- **Database:**
-  
-  [![My Skills](https://skillicons.dev/icons?i=mongodb,mysql,postgres,mariadb&theme=light)](https://skillicons.dev)
-    
+### Data Visualization and Reporting
 
-- **Version Control:**
-  
-  [![My Skills](https://skillicons.dev/icons?i=git,github&theme=light)](https://skillicons.dev)
+- Plotly
+- Streamlit
+- Tableau
+- Data Storytelling and Dashboard Development
 
+### AI and Agent Development
 
-- **Tools:**
+- Ollama
+- Local LLMs (Qwen)
+- smolagents
+- Model Context Protocol (MCP)
+- AI-assisted Analytical Workflows
 
-  [![My Skills](https://skillicons.dev/icons?i=npm,pnpm,vscode,vercel,postman,pycharm,idea,phpstorm,fastapi&theme=light)](https://skillicons.dev)
+### Software Development
 
-- **Other**
+- React, Next.js, JavaScript, TypeScript
+- Node.js, PHP, HTML, CSS
+- Git and GitHub
 
-  [![My Skills](https://skillicons.dev/icons?i=regex,latex,linux,ubuntu,apple,linkedin,codepen,notion&theme=light)](https://skillicons.dev)
+### Tools and Environment
+
+- VS Code, PyCharm
+- Jupyter Notebook
+- Docker
+- Linux, macOS
 
 ## Selected Projects
 
 ### Current Project: H&M Customer Intelligence – Customer Behaviour, Segmentation and Product Preferences
 
-- **Description:** Analysing H&M purchasing data to investigate customer behaviour, purchasing patterns, RFM segmentation, customer retention and product preferences. Developing a local AI-powered Data Analyst Agent using LLMs and MCP to support analytical workflows and generate data-driven insights.
-  
-- **Technologies Used:** Python, SQL, PostgreSQL, dbt, Pandas, NumPy, Ollama, Qwen, smolagents, MCP, Streamlit, Plotly.
+**Status:** In development
+
+- **Description:** Analysing H&M purchasing data to understand customer behaviour, purchasing patterns, RFM segmentation, customer retention, and product preferences. The project also explores a locally hosted AI-powered Data Analyst Agent using LLMs and MCP to support analytical workflows.
+- **Technologies:** Python, SQL, PostgreSQL, dbt, Pandas, NumPy, Ollama, Qwen, smolagents, MCP, Streamlit, Plotly.
+- **Analytical Scope:** Descriptive and diagnostic analytics, customer segmentation, cohort analysis, repeat purchasing, and product preferences.
 
 ### Project 1: [Global Commodity Markets and Consumer Price Inflation Analysis (2015–2026)](https://github.com/alihinnawe/global-events-food-inflation)
 
-- **Description:** Analysed commodity-price movements and consumer-price inflation across five European countries using statistical methods and time-series analysis. Developed an interactive Streamlit application to present findings.
-
-- **Technologies Used:** Python, Pandas, NumPy, Statistical Analysis, World Bank, Eurostat, Plotly, Streamlit.
+- **Description:** Analysed international commodity-price movements and consumer-price inflation across five European countries using World Bank and Eurostat data. Applied statistical screening, time-series analysis, and commodity–inflation comparisons. Developed an interactive Streamlit application to present the findings.
+- **Technologies:** Python, Pandas, NumPy, Statistical Analysis, World Bank Data, Eurostat, Plotly, Streamlit.
 
 ### Project 2: [AID-LINGUA-AI-NEWS](https://github.com/alihinnawe/AID-LINGUA-AI-NEWS)
 
-- Description: A noteworthy achievement during this period was successfully leading the development of a responsive and user-friendly web application using React for the AID-LINGUA-AI-NEWS newsletter, catering to individuals with
-accessibility needs.
-- Technologies Used:  React, Mongo DB, Node Js.
+- **Description:** Contributed to the development of a responsive newsletter web application designed to improve accessibility for users with different accessibility needs.
+- **Technologies:** React, MongoDB, Node.js.
 
-### Project 3:[Tourio App](https://github.com/alex-code42/ali_alex_tourio_app)
+### Project 3: [Tourio App](https://github.com/alex-code42/ali_alex_tourio_app)
 
-- Description: The best friend of all travelers: it displays sights you want to visit and lets you edit them.
-- Technologies Used:  HTML, CSS, JavaScript.
-  
-### Project 4:[Weather & Activities App](https://github.com/alihinnawe/Ali-Serge-Weather)
-- Description: An app that fetches a weather object from an API and conditionally picks activities from a list to display as suggestions.
-- Technologies Used: HTML, CSS, JavaScript.
-  
+- **Description:** A travel application that allows users to discover sights they want to visit and manage their selected destinations.
+- **Technologies:** HTML, CSS, JavaScript.
+
+### Project 4: [Weather & Activities App](https://github.com/alihinnawe/Ali-Serge-Weather)
+
+- **Description:** Developed an application that retrieves weather information from an API and suggests activities based on the returned weather conditions.
+- **Technologies:** HTML, CSS, JavaScript.
+
 ### Project 5: [Rick and Morty App](https://github.com/alihinnawe/Ali-Rouzbehan-Proj3)
-- Description: Create a single-page app for browsing all the characters of the famous TV show Rick and Morty.
-- Technologies Used:  HTML, CSS, JavaScript, React.
 
-## Learning Process
+- **Description:** Developed a single-page application for browsing characters from the Rick and Morty series.
+- **Technologies:** HTML, CSS, JavaScript, React.
 
-### MongoDB: [MongoDB fundamentals](https://www.amazon.com/MongoDB-Jobseekers-heights-career-English/dp/9355518250)
-  20-1-2024 to 31-01-2024
-- What I learned:
-  1. Gain a comprehensive understanding of MongoDB's architecture and data model.
-  2. Learn to perform CRUD operations (Create, Read, Update, Delete) in MongoDB.
-  3. Understand indexing strategies for optimizing query performance.
-  4. Discover MongoDB's aggregation framework for complex data analysis.
-
-### MongoDB: [Full Stack Development withMongoDB](https://bpbonline.com/products/full-stack-development-with-mongodb?_pos=1&_sid=a53a2c992&_ss=r)
-  01-02-2024 to 02-02-2024
-- What I learned:
- 1. Using JavaScript (Node.js) with MongoDB.
- 2. Installing Node.js and setting up the environment for server-side JavaScript.
- 3. Installing and setting up the NPM MongoDB library.
- 4. Connecting and working with MongoDB server using Node.js
-    
 ## Education
 
-**Master of Science / Cognitive Systems: Language, Learning and Reasoning**
-Universität Potsdam,
-*Graduation Date:  January 2022*
+**M.Sc. Cognitive Systems – Language, Learning and Reasoning**  
+University of Potsdam, Germany  
+Graduation: January 2022
 
-## Certificates 
+## Certificates and Training
 
-**FiGD Akademie / FULL-Stack Web Developer**
+**neuefische – Data Analytics Training**
 
-10 March 2025  - 07 June 2025
-- 12-week intensive CMS Development (OOP PHP, Word press & Mysql).
+- Data analytics, Python, SQL, data preparation, statistical analysis, and data visualization.
 
-25 November 2024  - 07 March 2025
-- 12-week intensive OOP JAVA.
+**FiGD Akademie – Full-Stack Web Development**
 
-17 June  -  23 August 2024
-- 12-week intensive Programmierung und Design fürs Web.
-  
-26 August 2024  -  22 November 2024
-- 12-week intensive Mobile Web App Development.
+- March 2025 – June 2025: CMS Development, OOP PHP, WordPress, and MySQL.
+- November 2024 – March 2025: Object-Oriented Programming with Java.
+- August 2024 – November 2024: Mobile Web App Development.
+- June 2024 – August 2024: Web Programming and Design.
 
-17 June  -  23 August 2024
-- 12-week intensive Programmierung und Design fürs Web.
+**SPICED Academy – Full-Stack Web Development Bootcamp**
 
-**SPICED ACADEMY / FULL-Stack Web Developer**
-
-June 2023 - Sept 2023
-- 12-week intensive Full Stack Web.
-Development Bootcamp at Spiced Academy.
+- June 2023 – September 2023.
+- Intensive full-stack web development training.
 
 ## Work Experience
 
-**System Administrator | Esiters, Lebanon**
-*2010 - 2015*
+**System Administrator | Esiters, Lebanon**  
+2010 – 2015
 
-- Creation and processing of master data.
-- Maintenance of system quality assurance.
-- Troubleshooting of system problems.
-- Creating workflow diagrams for negotiated statements of requirements.
-    
+- Created and processed master data.
+- Maintained system quality assurance.
+- Investigated and resolved system issues.
+- Created workflow diagrams based on business and system requirements.
+
 ## Contact
 
-Feel free to reach out to me via [email](mailto:hinnaweali@gmail.com) I'm always open to new opportunities and collaborations.
+Feel free to reach out via [email](mailto:hinnaweali@gmail.com). I'm open to opportunities in data analytics, business intelligence, data quality, and related fields.
 
 Thank you for visiting my portfolio!
-
-
-
