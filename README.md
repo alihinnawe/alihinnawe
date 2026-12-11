@@ -52,11 +52,17 @@ Hello, I'm Ali Hinnawe, an aspiring full-stack web developer. I'm passionate abo
 
 ## Selected Projects
 
+### Current Project: H&M Customer Intelligence – Customer Behaviour, Segmentation and Product Preferences
+
+- **Description:** Analysing H&M purchasing data to investigate customer behaviour, purchasing patterns, RFM segmentation, customer retention and product preferences. Developing a local AI-powered Data Analyst Agent using LLMs and MCP to support analytical workflows and generate data-driven insights.
+  
+- **Technologies Used:** Python, SQL, PostgreSQL, dbt, Pandas, NumPy, Ollama, Qwen, smolagents, MCP, Streamlit, Plotly.
+
 ### Project 1: [Global Commodity Markets and Consumer Price Inflation Analysis (2015–2026)](https://github.com/alihinnawe/global-events-food-inflation)
 
-- Description: Analysed commodity-price movements and consumer-price inflation across five European countries using statistical methods and time-series analysis. Developed an interactive Streamlit application to present findings.
+- **Description:** Analysed commodity-price movements and consumer-price inflation across five European countries using statistical methods and time-series analysis. Developed an interactive Streamlit application to present findings.
 
-- Technologies Used: Python, Pandas, NumPy, Statistical Analysis, World Bank, Eurostat, Plotly, Streamlit.
+- **Technologies Used:** Python, Pandas, NumPy, Statistical Analysis, World Bank, Eurostat, Plotly, Streamlit.
 
 ### Project 2: [AID-LINGUA-AI-NEWS](https://github.com/alihinnawe/AID-LINGUA-AI-NEWS)
 
