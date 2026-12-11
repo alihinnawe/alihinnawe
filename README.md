@@ -22,11 +22,6 @@ I am interested in applying data analytics, statistical thinking, and AI technol
 - [Work Experience](#work-experience)
 - [Contact](#contact)
 
-## About Me
-
-Hello, I'm Ali Hinnawe, an aspiring full-stack web developer. I'm passionate about building innovative web applications, and I thrive in collaborative environments where I can contribute to creative problem-solving.
-
-
 ## Skills
 
 - **Front-End Development:**
