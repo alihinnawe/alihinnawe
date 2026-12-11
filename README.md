@@ -46,11 +46,7 @@ I am interested in applying data analytics, statistical thinking, and AI technol
 
 ### AI and Agent Development
 
-- Ollama
-- Local LLMs (Qwen)
-- smolagents
-- Model Context Protocol (MCP)
-- AI-assisted Analytical Workflows
+- Claude Code (In progress).
 
 ### Software Development
 
@@ -62,7 +58,6 @@ I am interested in applying data analytics, statistical thinking, and AI technol
 
 - VS Code, PyCharm
 - Jupyter Notebook
-- Docker
 - Linux, macOS
 
 ## Selected Projects
