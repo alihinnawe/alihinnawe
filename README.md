@@ -12,10 +12,7 @@ Beyond traditional analytics, I am exploring local AI-powered analytical agents 
 I am interested in applying data analytics, statistical thinking, and AI technologies to solve practical business problems and support data-driven decision-making.
 
 
-
 ## Table of Contents
-
-- [About Me](#about-me)
 - [Skills](#skills)
 - [Projects](#projects)
 - [Education](#education)
