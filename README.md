@@ -52,10 +52,11 @@ Hello, I'm Ali Hinnawe, an aspiring full-stack web developer. I'm passionate abo
 
 ## Selected Projects
 
-### Project 1: [portfolio-react](https://github.com/alihinnawe/portfolio-react)
+### Project 1: [Global Commodity Markets and Consumer Price Inflation Analysis (2015–2026)](https://github.com/alihinnawe/global-events-food-inflation)
 
-- Description: Building my portfolio with ```React```.
-- Technologies Used:  Technologies Used:  HTML, CSS, React.
+- Description: Analysed commodity-price movements and consumer-price inflation across five European countries using statistical methods and time-series analysis. Developed an interactive Streamlit application to present findings.
+
+- Technologies Used: Python, Pandas, NumPy, Statistical Analysis, World Bank, Eurostat, Plotly, Streamlit.
 
 ### Project 2: [AID-LINGUA-AI-NEWS](https://github.com/alihinnawe/AID-LINGUA-AI-NEWS)
 
