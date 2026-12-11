@@ -12,6 +12,35 @@ Beyond traditional analytics, I am exploring locally hosted AI-powered analytica
 
 I am interested in applying data analytics, statistical thinking, and AI technologies to solve practical business problems and support data-driven decision-making.
 
+
+## Development Activity
+
+A visual overview of my ongoing development, contributions, and technical work.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+          srcset="./assets/contributions.dark.svg">
+  <img src="./assets/contributions.light.svg"
+       alt="3D GitHub contribution calendar"
+       width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+          srcset="./assets/composition.dark.svg">
+  <img src="./assets/composition.light.svg"
+       alt="Contribution composition"
+       width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+          srcset="./assets/portfolio.dark.svg">
+  <img src="./assets/portfolio.light.svg"
+       alt="Repository development timeline"
+       width="100%">
+</picture>
+
 ## Table of Contents
 
 - [Skills](#skills)
