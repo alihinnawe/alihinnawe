@@ -1,6 +1,16 @@
 # I code because I enjoy creating things that make life simpler, quicker, and more enjoyable. And just like pizza, I think good code should be shared with everyone.
 ## Introduction
-Welcome to my portfolio! I'm Ali Hinnawe, Front-end Developer venturing into the world of web development. My journey is fueled by a passion for creating impactful web applications and a genuine curiosity to explore both front-end and back-end technologies.
+
+Welcome to my portfolio! I'm Ali Hinnawe, a **Junior Data Analyst** with an M.Sc. in Data Science from the University of Potsdam and recently completed Data Analytics training at neuefische.
+
+My background combines data analysis, statistical methods, and technical problem-solving. I work with SQL, Python, PostgreSQL, and dbt to prepare, validate, analyse, and transform data into meaningful insights.
+
+My projects include a cross-country economic analysis using World Bank and Eurostat data to investigate commodity-price movements and consumer-price inflation across five European countries. I am also developing an H&M Customer Intelligence project focused on customer behaviour, purchasing patterns, segmentation, and product preferences.
+
+Beyond traditional analytics, I am exploring local AI-powered analytical agents using LLMs, Python, and the Model Context Protocol (MCP) to automate analytical workflows and make data insights more accessible.
+
+I am interested in applying data analytics, statistical thinking, and AI technologies to solve practical business problems and support data-driven decision-making.
+
 
 
 ## Table of Contents
