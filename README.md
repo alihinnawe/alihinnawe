@@ -160,6 +160,6 @@ Graduation: January 2022
 
 ## Contact
 
-Feel free to reach out via [email](mailto:hinnaweali@gmail.com). I'm open to opportunities in data analytics, business intelligence, data quality, and related fields.
+Feel free to reach out via [email](mailto:alihinnawe@proton.me). I'm open to opportunities in data analytics, business intelligence, data quality, and related fields.
 
 Thank you for visiting my portfolio!
